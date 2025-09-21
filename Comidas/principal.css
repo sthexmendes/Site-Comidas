@@ -1,0 +1,194 @@
+* {
+    margin: 0;
+    font-family: Montserrat;
+}
+
+.logo{
+    font-size: 30px;
+    color: rgb(0, 0, 0);
+    font-style: bold;
+    padding: 20px;
+}
+
+nav{
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(255, 207, 190);
+display: flex;
+padding: 5px;
+box-shadow: 5px 5px 10px rgba(165, 94, 94, 0.5);
+}
+
+.menu{
+display: flex;
+align-items: center;
+gap: 20px;
+
+}
+
+.menu a, .menu img{
+    background-color: rgb(255, 207, 190);
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+padding: 10px;
+border-radius: 20px;
+transition: background 0.3s;
+
+}
+
+
+.menu a:hover{
+background-color: rgb(255, 230, 230);
+}
+
+.div1{ 
+    width: 650px;
+    height: 500px;
+    background-color: cornsilk;
+box-shadow: 5px 5px 10px rgba(0,0,0,0.5);
+    padding: 20px;
+    font-size: 25px;
+    margin: 40px;
+    border-radius: 20px;
+    position:relative;
+    text-align: center;
+    justify-content: center;
+}
+
+
+.ima{
+    width: 600px;
+    height: auto;
+    border-radius: 40px;
+    margin-left: 20px;
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.5);;
+}
+
+.foto{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.img2{
+    padding: 20px;
+    justify-content: center;
+    display: flex;
+    gap: 60px;
+    position:relative;
+    margin-top: 10%;
+}
+.img{
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.5);;
+}
+
+
+.cenoura{
+    padding: 20px;
+    display: flex;
+    margin-left: 20px;
+    margin-top: 9%;
+    position: absolute;
+    border-radius: 50px;
+    transition: 0.5s ease;
+   
+}
+
+.cenoura:hover{
+    transform: scale(1.1);
+}
+
+
+
+.batata{
+    padding: 20px;
+    display: flex;
+    margin-left: 490px;
+    margin-top: 9%;
+    position: absolute;
+    border-radius: 50px;
+     transition: 0.5s ease;
+}
+
+
+.batata:hover{
+    transform: scale(1.1);
+}
+
+.pepino{
+    padding: 20px;
+    display: flex;
+    position:absolute;
+    margin-top: 9%;
+    margin-left: 950px;
+    border-radius: 50px;
+     transition: 0.5s ease;
+}
+
+.pepino:hover{
+    transform: scale(1.1);
+}
+
+.centro{
+    display: flex;
+    justify-content: center;
+   margin-top: 0;
+    gap: 20px;
+}
+
+.divbene{
+    width: 450px;
+    height: 900px;
+    background-color: cornsilk;
+box-shadow: 5px 5px 10px rgba(0,0,0,0.5);
+    padding: 20px;
+    font-size: 25px;
+    margin: 40px;
+    margin-top: 7%;
+    border-radius: 20px;
+    position:relative;
+    text-align: center;
+    
+}
+
+.divtab{
+     width: 450px;
+    height: 350px;
+    background-color: cornsilk;
+box-shadow: 5px 5px 10px rgba(0,0,0,0.5);
+    padding: 20px;
+    font-size: 25px;
+    position:relative;
+    border-radius: 20px;
+    margin: 40px;
+    margin-top: 7%;
+    text-align: center;
+   
+}
+
+.divmal{
+     width: 450px;
+    height: 670px;
+    background-color: cornsilk;
+box-shadow: 5px 5px 10px rgba(0,0,0,0.5);
+    padding: 20px;
+    font-size: 25px;
+    margin: 40px;
+    border-radius: 20px;
+    position:relative;
+    margin-top: 7%;
+    text-align: center;
+    
+    
+}
+
+.criar{
+    padding: 20px;
+    display: flex;
+    position: relative;
+    border-radius: 50px;
+     transition: 0.5s ease;
+}
+.criar:hover{
+    transform: scale(1.1);
+}
